@@ -1,0 +1,38 @@
+컴퓨터 비전 (Computer Vision) 기술
+
+컴퓨터 비전은 컴퓨터가 디지털 이미지나 비디오를 분석하고 이해할 수 있게 하는 
+인공지능 분야입니다.
+
+주요 기술:
+
+1. 이미지 분류 (Image Classification)
+   - CNN(Convolutional Neural Network) 활용
+   - ResNet, VGG, EfficientNet 등 모델
+   - ImageNet 데이터셋으로 사전 학습
+
+2. 객체 탐지 (Object Detection)
+   - 이미지 내 객체 위치와 종류 파악
+   - YOLO, Faster R-CNN, SSD 알고리즘
+   - 실시간 탐지 가능
+
+3. 이미지 분할 (Segmentation)
+   - 시맨틱 세그멘테이션: 픽셀별 분류
+   - 인스턴스 세그멘테이션: 개별 객체 구분
+   - U-Net, Mask R-CNN 활용
+
+4. 얼굴 인식 (Face Recognition)
+   - 얼굴 탐지 및 특징점 추출
+   - 얼굴 임베딩으로 신원 확인
+   - 보안, 출입 관리 시스템
+
+5. 자세 추정 (Pose Estimation)
+   - 인체 관절 위치 추적
+   - 스포츠 분석, 피트니스 앱
+   - OpenPose, MediaPipe 활용
+
+응용 분야:
+- 자율 주행 자동차
+- 의료 영상 분석 (X-ray, CT, MRI)
+- 제조업 품질 검사
+- 증강 현실 (AR)
+- 보안 및 감시 시스템

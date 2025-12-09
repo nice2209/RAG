@@ -1,0 +1,37 @@
+자연어 처리(NLP) 기술 개요
+
+자연어 처리(Natural Language Processing, NLP)는 컴퓨터가 인간의 언어를 이해하고 
+처리할 수 있게 하는 인공지능의 한 분야입니다.
+
+NLP의 주요 기술:
+
+1. 토큰화 (Tokenization)
+   - 텍스트를 단어나 문장 단위로 분리
+   - 형태소 분석을 통한 언어 구조 파악
+   - 한국어의 경우 KoNLPy, Mecab 등 사용
+
+2. 임베딩 (Embedding)
+   - 단어를 벡터로 변환 (Word2Vec, GloVe)
+   - 문장 임베딩 (BERT, Sentence-BERT)
+   - 의미적 유사도 계산 가능
+
+3. 개체명 인식 (NER)
+   - 텍스트에서 인물, 장소, 기관 등 추출
+   - 정보 추출 시스템의 기반 기술
+   - 뉴스 분석, 문서 분류에 활용
+
+4. 감정 분석 (Sentiment Analysis)
+   - 텍스트의 긍정/부정/중립 판단
+   - 소셜 미디어 모니터링
+   - 고객 리뷰 분석
+
+5. 기계 번역 (Machine Translation)
+   - Transformer 아키텍처 기반
+   - Google 번역, Papago 등
+   - 다국어 지원 확대
+
+NLP 응용 분야:
+- 챗봇 및 가상 비서
+- 문서 요약 및 생성
+- 질의응답 시스템 (QA)
+- 검색 엔진 최적화

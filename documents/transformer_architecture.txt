@@ -1,0 +1,53 @@
+트랜스포머(Transformer) 아키텍처
+
+트랜스포머는 2017년 "Attention is All You Need" 논문에서 소개된 
+딥러닝 아키텍처로, 현대 AI의 기반이 되는 핵심 기술입니다.
+
+트랜스포머의 핵심 구성요소:
+
+1. Self-Attention (자기 주의 메커니즘)
+   - 입력 시퀀스 내 모든 위치 간 관계 학습
+   - Query, Key, Value 벡터 사용
+   - 병렬 처리로 학습 속도 향상
+
+2. Multi-Head Attention
+   - 여러 Attention을 병렬로 수행
+   - 다양한 관점에서 정보 추출
+   - 일반적으로 8~12개 헤드 사용
+
+3. Positional Encoding
+   - 위치 정보를 벡터에 추가
+   - 순서 정보 보존
+   - 사인/코사인 함수 또는 학습 가능한 임베딩
+
+4. Feed-Forward Network
+   - 각 위치에 독립적으로 적용
+   - 비선형 변환 수행
+   - 일반적으로 2층 MLP
+
+5. Layer Normalization
+   - 학습 안정화
+   - Pre-LN vs Post-LN 방식
+
+트랜스포머 변형:
+
+1. Encoder-only (BERT 계열)
+   - 양방향 컨텍스트 이해
+   - 문장 분류, NER 등에 적합
+   - BERT, RoBERTa, ALBERT
+
+2. Decoder-only (GPT 계열)
+   - 자기회귀적 생성
+   - 텍스트 생성에 적합
+   - GPT, LLaMA, Claude
+
+3. Encoder-Decoder (T5 계열)
+   - 시퀀스-투-시퀀스 작업
+   - 번역, 요약에 적합
+   - T5, BART
+
+발전 방향:
+- 효율적인 Attention (Linear Attention)
+- 긴 컨텍스트 처리
+- Mixture of Experts (MoE)
+- State Space Models (Mamba)

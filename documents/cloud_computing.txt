@@ -1,0 +1,55 @@
+클라우드 컴퓨팅 (Cloud Computing)
+
+클라우드 컴퓨팅은 인터넷을 통해 컴퓨팅 리소스를 제공하는 서비스입니다.
+서버 구매 없이 필요한 만큼 사용하고 비용을 지불합니다.
+
+클라우드 서비스 모델:
+
+1. IaaS (Infrastructure as a Service)
+   - 가상 서버, 스토리지, 네트워크 제공
+   - AWS EC2, Google Compute Engine, Azure VM
+   - 인프라 관리 책임은 사용자
+
+2. PaaS (Platform as a Service)
+   - 개발 플랫폼 제공
+   - Heroku, Google App Engine, Azure App Service
+   - 인프라 관리 불필요
+
+3. SaaS (Software as a Service)
+   - 완성된 소프트웨어 제공
+   - Gmail, Slack, Salesforce
+   - 사용만 하면 됨
+
+주요 클라우드 제공자:
+
+1. AWS (Amazon Web Services)
+   - 가장 큰 시장 점유율
+   - 200개 이상 서비스
+   - S3, EC2, Lambda, RDS 등
+
+2. Google Cloud Platform (GCP)
+   - 빅데이터/ML 강점
+   - BigQuery, Vertex AI
+   - 강력한 네트워크
+
+3. Microsoft Azure
+   - 기업 시장 강세
+   - Microsoft 제품 통합
+   - Azure OpenAI Service
+
+4. 기타
+   - Oracle Cloud
+   - IBM Cloud
+   - 네이버 클라우드, NHN 클라우드 (국내)
+
+AI/ML 클라우드 서비스:
+- AWS SageMaker
+- Google Vertex AI
+- Azure Machine Learning
+- 관리형 GPU 인스턴스
+
+클라우드 장점:
+- 초기 비용 절감
+- 유연한 확장성
+- 글로벌 가용성
+- 관리 부담 감소

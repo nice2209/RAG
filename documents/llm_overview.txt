@@ -1,0 +1,45 @@
+대규모 언어 모델 (LLM) 개요
+
+대규모 언어 모델(Large Language Model, LLM)은 방대한 텍스트 데이터로 학습된 
+인공지능 모델로, 자연어를 이해하고 생성할 수 있습니다.
+
+주요 LLM 모델들:
+
+1. GPT 시리즈 (OpenAI)
+   - GPT-3.5: ChatGPT의 기반 모델
+   - GPT-4: 멀티모달 지원 (텍스트 + 이미지)
+   - GPT-4 Turbo: 더 긴 컨텍스트 윈도우
+
+2. Claude (Anthropic)
+   - Constitutional AI 방식
+   - 안전성과 유용성 균형
+   - Claude 3 Opus/Sonnet/Haiku
+
+3. Gemini (Google)
+   - 멀티모달 네이티브 설계
+   - Gemini Pro, Gemini Ultra
+   - Google 서비스 통합
+
+4. LLaMA (Meta)
+   - 오픈소스 LLM
+   - 연구 및 상업적 사용 가능
+   - LLaMA 2, LLaMA 3 버전
+
+5. Mistral
+   - 유럽 기반 오픈소스 LLM
+   - 효율적인 성능 대비 크기
+   - Mixtral (MoE 아키텍처)
+
+LLM 핵심 기술:
+- Transformer 아키텍처
+- Attention Mechanism
+- 토큰화 및 임베딩
+- RLHF (인간 피드백 강화학습)
+- 프롬프트 엔지니어링
+
+활용 분야:
+- 대화형 AI 어시스턴트
+- 코드 생성 및 디버깅
+- 문서 작성 및 요약
+- 번역 및 다국어 지원
+- 교육 및 튜터링

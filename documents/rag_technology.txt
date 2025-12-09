@@ -1,0 +1,47 @@
+RAG (Retrieval-Augmented Generation) 기술
+
+RAG는 검색 증강 생성 기술로, 외부 지식을 활용하여 LLM의 답변 품질을 높이는 방법입니다.
+
+RAG의 작동 원리:
+
+1. 문서 준비 단계
+   - 문서를 작은 청크로 분할
+   - 각 청크를 벡터로 변환 (임베딩)
+   - 벡터 데이터베이스에 저장
+
+2. 검색 단계
+   - 사용자 질문을 벡터로 변환
+   - 유사한 문서 청크 검색
+   - 관련성 높은 상위 k개 선택
+
+3. 생성 단계
+   - 검색된 문서를 컨텍스트로 제공
+   - LLM이 컨텍스트 기반 답변 생성
+   - 출처 정보와 함께 제공
+
+RAG의 장점:
+- 환각(Hallucination) 감소
+- 최신 정보 반영 가능
+- 도메인 특화 지식 활용
+- 답변의 출처 추적 가능
+- LLM 재학습 없이 지식 업데이트
+
+주요 구성 요소:
+- 임베딩 모델: OpenAI, Sentence-BERT, BGE
+- 벡터 DB: ChromaDB, Pinecone, Weaviate, FAISS
+- LLM: GPT-4, Claude, Gemini, LLaMA
+- 프레임워크: LangChain, LlamaIndex
+
+RAG 최적화 기법:
+- 청크 크기 조절
+- 하이브리드 검색 (키워드 + 시맨틱)
+- 리랭킹 (Reranking)
+- 쿼리 확장 (Query Expansion)
+- 다단계 검색 (Multi-hop Retrieval)
+
+활용 사례:
+- 기업 내부 문서 검색
+- 고객 지원 챗봇
+- 법률/의료 문서 분석
+- 연구 논문 검색
+- 제품 매뉴얼 QA

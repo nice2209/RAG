@@ -1,0 +1,63 @@
+Python 프로그래밍 기초
+
+Python은 간결하고 읽기 쉬운 문법으로 인기 있는 프로그래밍 언어입니다.
+AI, 데이터 분석, 웹 개발 등 다양한 분야에서 사용됩니다.
+
+기본 문법:
+
+1. 변수와 자료형
+   - 정수(int): x = 10
+   - 실수(float): y = 3.14
+   - 문자열(str): name = "Python"
+   - 불린(bool): is_valid = True
+   - 리스트(list): items = [1, 2, 3]
+   - 딕셔너리(dict): data = {"key": "value"}
+
+2. 조건문
+   if condition:
+       # 실행 코드
+   elif another_condition:
+       # 실행 코드
+   else:
+       # 실행 코드
+
+3. 반복문
+   for item in items:
+       print(item)
+   
+   while condition:
+       # 실행 코드
+
+4. 함수
+   def function_name(param1, param2):
+       # 함수 본문
+       return result
+
+5. 클래스
+   class MyClass:
+       def __init__(self, value):
+           self.value = value
+       
+       def method(self):
+           return self.value
+
+주요 라이브러리:
+- NumPy: 수치 계산
+- Pandas: 데이터 분석
+- Matplotlib: 데이터 시각화
+- Scikit-learn: 머신러닝
+- TensorFlow/PyTorch: 딥러닝
+- FastAPI/Flask: 웹 개발
+
+패키지 관리:
+- pip: 표준 패키지 관리자
+- conda: 과학 컴퓨팅용 패키지 관리
+- venv: 가상 환경 생성
+- requirements.txt: 의존성 관리
+
+Python 활용 분야:
+- 인공지능/머신러닝
+- 데이터 분석/시각화
+- 웹 개발 (Django, Flask)
+- 자동화 스크립트
+- 게임 개발

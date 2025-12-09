@@ -1,0 +1,38 @@
+딥러닝(Deep Learning) 심화
+
+딥러닝은 인공 신경망을 기반으로 한 머신러닝의 한 분야로, 
+여러 층(layer)을 쌓아 복잡한 패턴을 학습합니다.
+
+신경망의 기본 구조:
+- 입력층 (Input Layer): 데이터 입력
+- 은닉층 (Hidden Layers): 특성 추출 및 변환
+- 출력층 (Output Layer): 최종 결과 출력
+- 활성화 함수: ReLU, Sigmoid, Tanh, Softmax
+
+주요 딥러닝 아키텍처:
+
+1. CNN (Convolutional Neural Network)
+   - 이미지 인식에 특화
+   - 합성곱 연산으로 공간적 특성 추출
+   - 응용: 얼굴 인식, 의료 영상 분석, 자율 주행
+
+2. RNN (Recurrent Neural Network)
+   - 순차 데이터 처리에 적합
+   - LSTM, GRU 등 변형 모델
+   - 응용: 자연어 처리, 음성 인식, 시계열 예측
+
+3. Transformer
+   - 어텐션 메커니즘 기반
+   - 병렬 처리 가능
+   - 대표 모델: BERT, GPT, T5
+   - 응용: 번역, 텍스트 생성, 챗봇
+
+4. GAN (Generative Adversarial Network)
+   - 생성자와 판별자의 경쟁 학습
+   - 응용: 이미지 생성, 스타일 변환, 데이터 증강
+
+딥러닝 프레임워크:
+- TensorFlow (Google)
+- PyTorch (Meta)
+- JAX (Google)
+- Keras (고수준 API)
